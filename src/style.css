@@ -1,0 +1,73 @@
+<style type="text/css" media="screen">
+body {           
+	margin: 30px auto;
+	color: #222;
+	max-width:52em;
+	font: 13px/1.5 verdana, sans-serif;
+  /*font: 93.1%/1.33em georgia, serif; 
+   */
+	background: no-repeat #fdfdfc;
+}
+a { 
+  text-decoration:none; 
+	border-bottom: 0px; 
+  font-weight:500;
+	color:	#f33;
+	}
+header {
+  padding: 0em;
+}
+header h1 {
+  margin-bottom: 0.5em;
+}
+footer {
+  margin-top: 2em; padding: 0em;
+}
+p{
+	max-width:40em;
+}
+h1, h2, h3,h4,h5,h6 {
+  line-height:1.5em;
+  color: #000;
+}
+h1, h2, h3, h1 a, h2 a, h3 a, h4 a{
+   text-decoration: none;
+   border: 0px;
+   background:inherit;
+}
+
+h1, h2,h3,h4 {
+  font-weight: 400;
+}
+
+h3{
+  font-variant: small-caps;
+  letter-spacing: 1px;
+}
+
+pre {
+	background-color: #fff;
+	border: solid 1px #eef;
+	margin:1em 0;
+	padding: 1em;
+}
+blockquote {
+color: #669;
+font-style: italic;
+font-weight: 300;
+margin:1.5em 10px;
+padding:.5em 10px;
+}
+
+blockquote:before {
+color:#ccc;
+content:open-quote;
+font-size:4em;
+line-height:.1em;
+margin-right:.25em;
+vertical-align:-.4em;
+}
+blockquote p {
+display:inline;
+}
+</style>

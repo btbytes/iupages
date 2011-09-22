@@ -1,0 +1,62 @@
+$if(html5)$
+<!DOCTYPE html>
+<html$if(lang)$ lang="$lang$"$endif$>
+$else$
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"$if(lang)$ lang="$lang$" xml:lang="$lang$"$endif$>
+$endif$
+<head>
+$if(html5)$
+  <meta charset="utf-8" />
+$else$
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+$endif$
+  <meta name="generator" content="pandoc" />
+$for(author)$
+  <meta name="author" content="$author$" />
+$endfor$
+$if(date)$
+  <meta name="date" content="$date$" />
+$endif$
+  <title>$if(title-prefix)$$title-prefix$ - $endif$$if(pagetitle)$$pagetitle$$endif$</title>
+$if(html5)$
+  <!--[if lt IE 9]>
+    <script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+  <![endif]-->
+$endif$
+$if(highlighting-css)$
+  <style type="text/css">
+$highlighting-css$
+  </style>
+$endif$
+$for(css)$
+  <link rel="stylesheet" href="$css$" $if(html5)$$else$type="text/css" $endif$/>
+$endfor$    
+<link rel="stylesheet" href="/css/skeleton/main.min.css" />
+$if(math)$
+$if(html5)$
+$else$
+  $math$
+$endif$
+$endif$
+$for(header-includes)$
+  $header-includes$
+$endfor$
+</head>
+<body>
+    <div class="container">
+      <div class="sixteen column content">
+	<p id="homelink"><a href="/" title="Pradeep Gowda dot com Home"><span id="pgfn">Pradeep</span> <span id="pgln">Gowda</span></a></p>
+	  $if(title)$
+          <h2 class="article-title">$title$</h2>
+          $endif$
+          $body$
+        <p id="copyright">&copy; 2003-2011 <a href="http://pradeepgowda.com">Pradeep Gowda</a></p>
+        $for(include-after)$
+        $include-after$
+        $endfor$
+      </p><!-- #ft -->
+    </div><!-- .twelve -->
+</div><!-- .container -->
+</body>
+</html>
