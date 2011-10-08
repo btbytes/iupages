@@ -1,6 +1,6 @@
-% [Pradeep Gowda](http://btbytes.com/)
+% Pradeep Gowda
 % 
-% 2011-09-22
+% 2011-10-08
 
 I am a graduate student at the Purdue School of Science in the [Computer
 Science](http://www.cs.iupui.edu) and [Mathematics](http://www.math.iupui.edu)
