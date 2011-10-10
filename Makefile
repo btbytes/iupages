@@ -5,7 +5,7 @@ html:
 	find www -type f | grep -e "Makefile" -e "markdown$$" -e "~" -e "less$$" -e "dummy.html" -e "targets.mk" | xargs -I {} rm {}
 
 compress: 
-	cd www; find . -type f -name "*.html" | xargs -I {} java -jar ../bin/htmlcompressor-1.4.3.jar --compress-js --compress-css --preserve-line-breaks --nomunge {} -o {}
+	cd www; find . -type f -name "*.html" | xargs -I {} java -jar ../bin/htmlcompressor-1.4.3.jar --compress-js --compress-css --nomunge {} -o {}
 	./compress.sh
 
 publish: all compress 
