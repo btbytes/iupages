@@ -4,7 +4,8 @@ body {
  	max-width: 960px;
 	color: #000;
 	font: 17px/1.5em georgia, serif;
-	background: no-repeat #fff;
+	background: url('bright_squares.png')  #fff;
+	background: url('old_mathematics.png')  #fff;
 }
 
 a { 

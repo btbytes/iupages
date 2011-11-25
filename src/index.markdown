@@ -1,11 +1,11 @@
 % Pradeep Gowda
 % 
-% 2011-10-08
+% 2011-10-09
 
-I am a graduate student at the Purdue School of Science in the [Computer
-Science](http://www.cs.iupui.edu) and [Mathematics](http://www.math.iupui.edu)
-departments. My interests are Applied Mathematics and Statistics,
-Programming Langauges, Algorithms and Machine Learning.
+I am a graduate student at the Purdue School of Science in the
+[Computer Science](http://www.cs.iupui.edu) department of IUPUI. My interests
+are Applied Mathematics and Statistics, Programming Langauges, 
+Algorithms and Machine Learning.
 
 
 # Spring 2009
