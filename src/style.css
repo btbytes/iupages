@@ -1,11 +1,17 @@
 <style type="text/css" media="screen">
-body {           
-	margin: 30px auto;
- 	max-width: 960px;
-	color: #000;
-	font: 17px/1.5em georgia, serif;
+html {
 	background: url('bright_squares.png')  #fff;
 	background: url('old_mathematics.png')  #fff;
+	background: url('img/roughcloth.png')  #fff;
+	background: url('img/bgnoise_lg.png')  #fff;
+}
+
+body { 
+    border: 20px auto;    
+	color: #000;
+	font: 13px/1.5em verdana, sans-serif;
+    background: #ffffff;
+    padding: 1em;
 }
 
 a { 
@@ -28,7 +34,6 @@ p{
 h1, h2, h3,h4,h5,h6 {
   line-height:1.5em;
   color: #000;
-  color: #a00;
 }
 h1, h2, h3, h1 a, h2 a, h3 a, h4 a{
    text-decoration: none;

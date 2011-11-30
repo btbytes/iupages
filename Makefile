@@ -9,7 +9,7 @@ compress:
 	./compress.sh
 
 publish: all compress 
-	rsync -r -a -e "ssh -l pradeep" --delete ./www/ pgowda@mercury.uits.indiana.edu:/fs/pgowda/www
+	rsync -r -a -e "ssh -l pradeep" --delete ./www/ pgowda@pegasus.cs.iupui.edu:~/public_html
 
 all: html
 

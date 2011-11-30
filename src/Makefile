@@ -9,9 +9,7 @@ PDFS = $(SRCS:.markdown=.pdf)
 		--standalone --html5 --smart --variable=homeurl:"http://mypage.iu.edu/~pgowda/"\
 		--mathjax=http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML\
 		--title-prefix="Pradeep Gowda" --offline --data-dir=$(HOME)/.pandoc\
-		--template=$(HOME)/.pandoc/templates/html.template\
-		--base-header-level=2  --include-in-header=style.css\
-		-o ../www/$@
+		--base-header-level=2 -o ../www/$@
 
 %.pdf : %.markdown
 	markdown2pdf $< 
