@@ -11,7 +11,6 @@ $if(html5)$
 $else$
   <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 $endif$
-  <meta name="generator" content="pandoc" />
 $for(author)$
   <meta name="author" content="$author$" />
 $endfor$
@@ -23,7 +22,11 @@ $if(html5)$
   <!--[if lt IE 9]>
     <script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
   <![endif]-->
-$endif$
+$endif$            
+
+<link rel="stylesheet" href="bootstrap.css" type="text/css" />
+<link rel="stylesheet" href="style2.css" type="text/css" />
+
 $if(highlighting-css)$
   <style type="text/css">
 $highlighting-css$
@@ -31,8 +34,7 @@ $highlighting-css$
 $endif$
 $for(css)$
   <link rel="stylesheet" href="$css$" $if(html5)$$else$type="text/css" $endif$/>
-$endfor$    
-<link rel="stylesheet" href="/css/skeleton/main.min.css" />
+$endfor$
 $if(math)$
 $if(html5)$
 $else$
@@ -41,22 +43,34 @@ $endif$
 $endif$
 $for(header-includes)$
   $header-includes$
-$endfor$
+  $endfor$
 </head>
-<body>
-    <div class="container">
-      <div class="sixteen column content">
-	<p id="homelink"><a href="/" title="Pradeep Gowda dot com Home"><span id="pgfn">Pradeep</span> <span id="pgln">Gowda</span></a></p>
-	  $if(title)$
-          <h2 class="article-title">$title$</h2>
-          $endif$
-          $body$
-        <p id="copyright">&copy; 2003-2011 <a href="http://pradeepgowda.com">Pradeep Gowda</a></p>
-        $for(include-after)$
-        $include-after$
-        $endfor$
-      </p><!-- #ft -->
-    </div><!-- .twelve -->
-</div><!-- .container -->
+<body>       
+	<div class="container">
+		<div class="content"> 
+			<div class="page-header">
+		          $if(title)$
+							<h1 class="title">$title$</h1>
+							$endif$
+						  </div>
+							$for(include-before)$
+							<div class="row">
+							$include-before$
+							</div>
+							$endfor$     
+$if(toc)$
+<div class="row">							
+$toc$
+</div>
+$endif$            
+<div class="row">
+$body$         
+</div>
+$for(include-after)$
+<div class="row">
+$include-after$
+</div>
+$endfor$         
+<div><!-- content --></div><!-- container -->
 </body>
 </html>
