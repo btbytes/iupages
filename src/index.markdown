@@ -22,7 +22,7 @@ Fall 2011
 
 Spring 2009
 
-:   * Computational Intelligence taught by [Prof. Russ Eberhart](http://www.engr.iupui.edu/~eberhart/).
+:   * ECE 53600 -- Computational Intelligence taught by [Prof. Russ Eberhart](http://www.engr.iupui.edu/~eberhart/).
 
 
 ----
