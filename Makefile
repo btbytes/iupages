@@ -1,6 +1,6 @@
 html:	
 	mkdir -p build www
-	cd src; make
+	cd src; make all
 	cp -r src/* www/
 	find www -type f | grep -e "Makefile" -e "markdown$$" -e "~" -e "less$$" -e "dummy.html" -e "targets.mk" | xargs -I {} rm {}
 

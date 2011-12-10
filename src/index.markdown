@@ -1,6 +1,6 @@
 % Pradeep Gowda
 % 
-% 2011-11-30
+% 2011-12-08
 
 I am a graduate student at the [Purdue](http://www.purdue.edu) [School of Science](http://science.iupui.edu) in the
 [Computer Science](http://www.cs.iupui.edu) department of [IUPUI](http://www.iupui.edu).
@@ -27,6 +27,6 @@ Spring 2009
 
 ----
 
-Find me on: [github](http://github.com/btbytes) and [Google Plus](http://gplus.to/btbytes).
+Find me on: [Twitter](http://twitter.com/btbytes), [Github](http://github.com/btbytes) and [Google+](http://gplus.to/btbytes).
 
 

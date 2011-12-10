@@ -104,4 +104,43 @@ form.horizontal .field label {display: inline; float: left; width: 140px; margin
 
 /* Useful classes */
 img.left {display: inline; float: left; margin: 0 1.5em .75em 0;}
-img.right {display: inline; float: right; margin: 0 0 .75em .75em;}
+img.right {display: inline; float: right; margin: 0 0 .75em .75em;}     
+
+/* PKG: Custom classes */
+h1 a, h2 a, h3 a, h4 a, h5 a, h6 a {
+    color: #000;
+    border:none;
+    text-decoration:none;
+}              
+a {text-decoration: none;
+    border-bottom: solid 1px #666;}
+a:visited {
+    text-decoration:none;
+    color: #00f;
+    border-bottom: solid 1px #aaa;;
+}         
+#sidebar{
+    float:right; 
+	width:20em; padding: 0.5em; 
+	margin: 1em 0em 1em 1em;
+	border:dotted 1px #ccc;
+}                                    
+
+code,
+kbd,
+pre,
+samp,
+tt {
+        font-family:            "Courier New", Courier, monospace;
+        font-size:                      100%;   /* Courier tends to be a little too small */
+}
+
+kbd,
+code.markup,                    /* HTML/CSS markup */
+span.markup,                    /* Alternative form for HTML/CSS markup */
+.title {                                /* Title in floating boxes / left sidebar */
+        font-weight:            bolder;
+}
+.unicode {
+        font-family:            "Arial Unicode MS", "Lucida Sans Unicode", Verdana, Arial, Helvetica, sans-serif;
+}

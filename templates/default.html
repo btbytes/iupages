@@ -45,9 +45,22 @@ $for(header-includes)$
   $header-includes$
   $endfor$
 </head>
-<body>       
+<body>               
+	
+	<!-- Navigation -->
+	<div class="topbar">
+      <div class="topbar-inner">
+        <div class="container">
+          <a class="brand" href="http://cs.iupui.edu/~pgowda/">Pradeep Gowda</a>
+          <ul class="nav">
+            <li class="active"><a href="http://cs.iupui.edu/~pgowda/">Home</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
 	<div class="container">
-		<div class="content"> 
+		<div class="content" id="main"> 
 			<div class="page-header">
 		          $if(title)$
 							<h1 class="title">$title$</h1>

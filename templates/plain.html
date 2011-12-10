@@ -45,25 +45,28 @@ $endfor$
 </head>
 <body>
     <div id="wrapper">
-	<section id="hd">
-	  <nav>
-	    <p id="logo"><a href="/" title="Pradeep Gowda dot com Home">PRADEEP GOWDA</a></p>
-	  </nav>
-	</section>
-	<section id="main">
+		<section id="hd">
+	    $for(include-after)$
+      $include-after$
+      $endfor$
+	  <section id="main">
+			
+      	$if(toc)$
+				<section id="sidebar">
+          <h4>Table of Contents</h4>
+	  	    $toc$
+	      </section>
+	  	 $endif$
           $if(title)$
-          <h2 class="article-title">$title$</h2>
+          <h1 class="article-title">$title$</h1>
           $endif$	  
           $body$
       </section>
-      <section id="sidebar">
-      $if(toc)$
-          <h4>Table of Contents</h4>
-	  $toc$
-	  $endif$
-      </section>
+      
       <section id="ft" role="contentinfo">
-        <p>&copy; 2003-2011 Pradeep Gowda</p>
+			  <nav>
+			    <p id="logo"><a href="http://cs.iupui.edu/~pgowda/">Pradeep Gowda</a></p>
+			  </nav>	
         $for(include-after)$
         $include-after$
         $endfor$
