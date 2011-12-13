@@ -1,5 +1,5 @@
 html:	
-	mkdir -p build www
+	mkdir -p www
 	cd src; make all
 	cp -r src/* www/
 	find www -type f | grep -e "Makefile" -e "markdown$$" -e "~" -e "less$$" -e "dummy.html" -e "targets.mk" | xargs -I {} rm {}
@@ -9,7 +9,7 @@ compress:
 	./compress.sh
 
 publish: all compress 
-	rsync -r -a -e "ssh -l pradeep" --delete ./www/ pgowda@pegasus.cs.iupui.edu:~/public_html
+	rsync -r -a --delete -e "ssh -l pradeep" --delete ./www/ pgowda@pegasus.cs.iupui.edu:~/public_html
 
 all: html
 
@@ -17,5 +17,11 @@ sync:
 	hg pull -u
 	hg commit -m "work in progress"
 	hg push
+
+clean:
+	rm -rf ./www
+	rm *~
+	rm ./src/*~
+	
 
 .PHONY: sync

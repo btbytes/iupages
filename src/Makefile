@@ -8,14 +8,14 @@ PDFS = $(SRCS:.markdown=.pdf)
 	pandoc $< -f markdown -t html \
 		--standalone --smart --variable=homeurl:"http://cs.iupui.edu/~pgowda/"\
 		--mathjax=http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML\
-		--title-prefix="Pradeep Gowda" --offline --data-dir=$(HOME)/.pandoc\
+		--offline --data-dir=$(HOME)/.pandoc\
 		--template=../templates/plain.html --css=aal.css -o ../www/$@
 
-papers.html : papers.markdown
+notes.html : notes.markdown
 	pandoc $< -f markdown -t html \
 		--standalone --smart --variable=homeurl:"http://cs.iupui.edu/~pgowda/" --toc\
 		--mathjax=http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML\
-		--title-prefix="Pradeep Gowda" --offline --data-dir=$(HOME)/.pandoc\
+		--offline --data-dir=$(HOME)/.pandoc\
 		--template=../templates/plain.html --css=aal.css -o ../www/$@
 
 
