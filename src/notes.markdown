@@ -1,4 +1,4 @@
-% Papers
+% Notes
 % Pradeep Gowda
 % 
 
@@ -18,7 +18,7 @@ I think aiming for a modest - one paper per week will still leave me with
 over 100 papers read over the course of 2 years of Masters program. 
 
 
-### How to select papers?
+How to select papers?
 
   * Ask your professor
   * Follow your nose. What subjects interest you?
@@ -30,7 +30,7 @@ best use of your time. Scan the abstract and the summary sections first.
 Paper authors do *get to the point* while writing the abstract 
 (they better!).
 
-### Why make notes?
+Why make notes?
 
 Once you select a paper to read, be thorough about it, especially if it
 is considered to be a "must read"/"the XY paper" etc.,. Having invested
@@ -46,12 +46,12 @@ Have a single file on your workstation where you can file away your notes,
 
 
 
-## On understanding Types, Data Abstraction and Polymorphism
+## 1. On understanding Types, Data Abstraction and Polymorphism
 
 by Cardelli and Wegner
 
 
-## Conception, evolution, and application of functional programming languages
+## 2. Conception, evolution, and application of functional programming languages
 
 by Paul Hudak (1989)
 
@@ -79,16 +79,16 @@ while reviewing some popular (Lisp, ML, Haskell) and some not so popular languag
 (API, ISwim). This paper was used extensiely in my CSCI 56500 -- PL class.
 
 
-## Programming languages for Distributed Computing Systems
+## 3. Programming languages for Distributed Computing Systems
 
 by Henri Bal, Jennifer Steiner and Andrew Tanenbaum
 
 
-## A Keynote Address on Concurrent Programming 
+## 4. A Keynote Address on Concurrent Programming 
 
 by P. Brinch Hansen
 
 
-## Software Transactional Memory
+## 5. Software Transactional Memory
 
 by Shavit and Touitou
