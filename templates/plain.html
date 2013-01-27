@@ -23,7 +23,7 @@ $if(html5)$
   <!--[if lt IE 9]>
     <script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
   <![endif]-->
-$endif$                            
+$endif$
 <link rel="stylesheet" href="aal.css" type="text/css" media="screen" title="default style" charset="utf-8">
 $if(highlighting-css)$
   <style type="text/css">
@@ -32,7 +32,7 @@ $highlighting-css$
 $endif$
 $for(css)$
   <link rel="stylesheet" href="$css$" $if(html5)$$else$type="text/css" $endif$/>
-$endfor$    
+$endfor$
 $if(math)$
 $if(html5)$
 $else$
@@ -45,28 +45,28 @@ $endfor$
 </head>
 <body>
     <div id="wrapper">
-		<section id="hd">
-	    $for(include-after)$
+        <section id="hd">
+        $for(include-after)$
       $include-after$
       $endfor$
-	  <section id="main">
-			
-      	$if(toc)$
-				<section id="sidebar">
+      <section id="main">
+
+        $if(toc)$
+                <section id="sidebar">
           <h4>Table of Contents</h4>
-	  	    $toc$
-	      </section>
-	  	 $endif$
+            $toc$
+          </section>
+         $endif$
           $if(title)$
           <h1 class="article-title">$title$</h1>
-          $endif$	  
+          $endif$
           $body$
       </section>
-      
+
       <section id="ft" role="contentinfo">
-			  <nav>
-			    <p id="logo"><a href="http://cs.iupui.edu/~pgowda/">Pradeep Gowda</a></p>
-			  </nav>	
+              <nav>
+                <p id="logo">Last Modified <a href="http://cs.iupui.edu/~pgowda/">$date$</a></p>
+              </nav>
         $for(include-after)$
         $include-after$
         $endfor$
