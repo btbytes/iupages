@@ -5,8 +5,8 @@ PDFS = $(SRCS:.markdown=.pdf)
 
 
 %.html : %.markdown
-	pandoc $< -f markdown -t html5 \
-        --smart --variable=homeurl:"http://cs.iupui.edu/~pgowda/"\
+	pandoc $< -f markdown+smart -t html5 \
+        --variable=homeurl:"http://cs.iupui.edu/~pgowda/"\
         --mathjax=http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML\
         --css=aal.css -o ../www/$@
 
