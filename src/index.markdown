@@ -6,3 +6,9 @@ I am a graduate student at the [Purdue](http://www.purdue.edu) [School of Scienc
 [Computer Science](http://www.cs.iupui.edu) department of [IUPUI](http://www.iupui.edu).
 
 ![](ffffee.png)
+
+
+---
+
+2025-08-02: [directory contents](tree.html)
+
