@@ -10,5 +10,15 @@ I am a graduate student at the [Purdue](http://www.purdue.edu) [School of Scienc
 
 ---
 
-2025-08-02: [directory contents](tree.html)
+
+![](REPL.png)
+
+
+![](REPL2.png)
+
+
+![](REPL3.png)
+
+
+![](REPL4.png)
 
